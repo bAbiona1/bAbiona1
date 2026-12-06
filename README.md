@@ -2,7 +2,7 @@
 
 I'm currently pursuing a Master's in Embedded Systems and IoT in France, with interests in product design, software development and applied artificial intelligence. I enjoy combining design and technology to build practical, user-centered digital solutions.
 
-[Portfolio](https://boluwatifeabiona.framer.website/) · Based in France
+Based in France
 
 ## Selected projects
 
