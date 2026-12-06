@@ -1,6 +1,6 @@
 # Hi, I'm Boluwatife Abiona
 
-I'm a Master's student in Embedded Systems and IoT based in France, interested in building useful digital products at the intersection of software development, applied AI and product design.
+I'm a Product Designer and Master's student in Embedded Systems and IoT based in France, interested in building useful digital products through UI/UX design, software development and applied AI.
 
 ## Selected projects
 
@@ -23,6 +23,6 @@ I'm a Master's student in Embedded Systems and IoT based in France, interested i
 
 ## Currently
 
-Exploring opportunities in frontend and application development, product design, applied AI and digital products. Available for a Master's internship starting February or March 2027.
+Exploring opportunities in product design, UI/UX, frontend and application development, and applied AI. Available for a Master's internship starting February or March 2027.
 
 [Portfolio](https://boluwatifeabiona.framer.website/)
